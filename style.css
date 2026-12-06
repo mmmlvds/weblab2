@@ -1,0 +1,208 @@
+body {
+  color: #000;
+  background: #fff;
+  font-family: "Inter", Arial, sans-serif;
+}
+
+.header {
+  display: flex;
+  min-height: 80px;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 16px 52px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.logo {
+  padding: 2px 12px;
+  border-radius: 24px;
+  background: #121212;
+  color: #fff;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 24px;
+  line-height: 1.2;
+  letter-spacing: 8px;
+}
+
+.navigation {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+.navigation a {
+  display: inline-block;
+  padding: 8px 0;
+  transition: color 0.2s ease;
+}
+
+.navigation a:hover {
+  color: #086077;
+}
+
+.hero {
+  max-width: 1440px;
+  min-height: 708px;
+  margin: 4px auto 0;
+  padding: 32px 52px;
+  background-color: #abe1ea;
+  background-image: url("assets/hero.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.hero-content {
+  max-width: 691px;
+}
+
+.hero h1 {
+  font-size: 62px;
+  font-weight: 700;
+  line-height: 72px;
+  letter-spacing: -1px;
+}
+
+.hero p {
+  max-width: 483px;
+  margin-top: 32px;
+  font-size: 20px;
+  line-height: 28px;
+  letter-spacing: -0.5px;
+}
+
+.button {
+  display: inline-flex;
+  min-width: 140px;
+  min-height: 40px;
+  padding: 8px 20px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #000;
+  border-radius: 45px;
+  background: #fff;
+  color: #000;
+  font-size: 16px;
+  line-height: 22px;
+  transition: background-color 0.2s ease;
+}
+
+.hero .button {
+  margin-top: 32px;
+}
+
+.button:hover {
+  background-color: #d7f3f8;
+}
+
+/* Нажатое состояние совпадает с голубым образцом в Figma. */
+.button:active {
+  background-color: #87daec;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid #086077;
+  outline-offset: 4px;
+}
+
+.products-dialog {
+  width: min(440px, calc(100% - 32px));
+  max-height: calc(100dvh - 32px);
+  margin: auto;
+  padding: 32px;
+  overflow: auto;
+  border: 1px solid #121212;
+  border-radius: 16px;
+  background: #fff;
+  color: #000;
+}
+
+.products-dialog::backdrop {
+  background: rgb(0 0 0 / 45%);
+}
+
+.products-dialog h2 {
+  font-size: 28px;
+  line-height: 1.2;
+}
+
+.product-list {
+  margin: 24px 0;
+  padding-left: 24px;
+}
+
+.product-list li + li {
+  margin-top: 8px;
+}
+
+.products-link {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.products-dialog form {
+  margin-top: 24px;
+}
+
+@media (max-width: 900px) {
+  .header {
+    padding-inline: 32px;
+  }
+
+  .navigation {
+    gap: 20px;
+  }
+
+  .hero {
+    min-height: 660px;
+    padding: 32px;
+    background-position: 58% center;
+  }
+
+  .hero-content {
+    max-width: 600px;
+  }
+
+  .hero h1 {
+    font-size: 52px;
+    line-height: 1.15;
+  }
+}
+
+@media (max-width: 600px) {
+  .header {
+    padding: 20px 24px;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .navigation {
+    column-gap: 20px;
+    row-gap: 4px;
+  }
+
+  .hero {
+    min-height: 700px;
+    padding: 32px 24px;
+    background-image: linear-gradient(rgb(203 239 244 / 65%), rgb(203 239 244 / 65%)), url("assets/hero.png");
+    background-position: 65% center;
+  }
+
+  .hero h1 {
+    font-size: clamp(32px, 8.5vw, 46px);
+    line-height: 1.15;
+    letter-spacing: -0.7px;
+  }
+
+  .hero p {
+    margin-top: 24px;
+    font-size: 18px;
+    line-height: 27px;
+  }
+}

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ostro connects those who make medicines with those who take them.">
+  <title>Ostro — HTML and CSS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="reset.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Шапка. Ссылки открывают соответствующие разделы учебного макета. -->
+  <header class="header">
+    <a class="logo" href="index.html" aria-label="Ostro home">OSTRO</a>
+    <nav aria-label="Main navigation">
+      <ul class="navigation" role="list">
+        <li><a href="https://www.figma.com/design/iO93LGyH6MgkzIkXZVsivf/Untitled--Copy-?node-id=2-162" target="_blank" rel="noopener noreferrer">About</a></li>
+        <li><a href="https://www.figma.com/design/iO93LGyH6MgkzIkXZVsivf/Untitled--Copy-?node-id=2-84" target="_blank" rel="noopener noreferrer">Products</a></li>
+        <li><a href="https://www.figma.com/design/iO93LGyH6MgkzIkXZVsivf/Untitled--Copy-?node-id=2-117" target="_blank" rel="noopener noreferrer">Team</a></li>
+        <li><a href="https://www.figma.com/design/iO93LGyH6MgkzIkXZVsivf/Untitled--Copy-?node-id=2-65" target="_blank" rel="noopener noreferrer">Contacts</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Первый экран из пункта 6. На странице один главный заголовок h1. -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <h1 id="hero-title">Guiding consumers and clinicians to the best treatment, faster</h1>
+        <p>Ostro creates informative connections between those who make medicines and those who take them.</p>
+        <button class="button" type="button" id="show-products" aria-haspopup="dialog">See products</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Кнопка выполняет действие на текущей странице и открывает диалог. -->
+  <dialog class="products-dialog" id="products-dialog" aria-labelledby="products-title">
+    <h2 id="products-title">Products</h2>
+    <ul class="product-list">
+      <li>Navigate</li>
+      <li>Attribute</li>
+      <li>Measure</li>
+      <li>Engage</li>
+    </ul>
+    <a class="products-link" href="https://www.figma.com/design/iO93LGyH6MgkzIkXZVsivf/Untitled--Copy-?node-id=2-84" target="_blank" rel="noopener noreferrer">View products in the design</a>
+    <form method="dialog">
+      <button class="button" type="submit">Close</button>
+    </form>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>
